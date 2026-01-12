@@ -1,0 +1,4 @@
+package searching
+
+class AStarSearch {
+}
